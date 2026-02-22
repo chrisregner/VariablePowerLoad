@@ -1,11 +1,11 @@
 local PoweredDescriptor = LuaUserData.RegisterType("Barotrauma.Items.Components.Powered")
 LuaUserData.MakeFieldAccessible(PoweredDescriptor, "powerIn")
 
-Hook.Patch("VariablePowerLoad", "Barotrauma.Items.Components.Powered", "GetCurrentPowerConsumption",
+Hook.Patch("VariablePowerLoadComponent", "Barotrauma.Items.Components.Powered", "GetCurrentPowerConsumption",
 function(instance, ptable)
     local item = instance.Item
 
-    if item.Prefab.Identifier.Value ~= "variablepowerload" then return end
+    if item.Prefab.Identifier.Value ~= "variablepowerloadcomponent" then return end
 
     -- print('found variablepowerload')
 
