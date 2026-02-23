@@ -1,4 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Variable Power Load Component" modversion="1.0.0.0" corepackage="False" steamworkshopid="3671183216" gameversion="1.11.5.0">
+<contentpackage name="Variable Power Load Component + Portable Junction Box" modversion="1.0.0.0" corepackage="False" steamworkshopid="3671183216" gameversion="1.11.5.0">
   <Item file="%ModDir%/VariablePowerLoadComponent.xml" />
+  <Item file="%ModDir%/PortableJunctionBox.xml" />
 </contentpackage>
