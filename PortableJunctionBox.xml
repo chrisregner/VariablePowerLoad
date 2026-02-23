@@ -1,14 +1,19 @@
-<Item name="Portable Junction Box" identifier="portablejunctionbox" tags="junctionbox" category="Electrical,Machine"
+<Item name="Portable Junction Box" identifier="portablejunctionbox" tags="junctionbox"
+    category="Electrical,Machine"
     description="" scale="0.5" allowedlinks="gap,door" linkable="true" damagedbyexplosions="true"
     explosiondamagemultiplier="0.2" GrabWhenSelected="true">
     <Upgrade gameversion="0.10.0.0" scale="*0.667" />
-    <Sprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="264,1,110,176" depth="0.8" canflipx="false"
+    <Sprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="264,1,110,176"
+        depth="0.8" canflipx="false"
         origin="0.5,0.5" />
+    <Body width="110" height="176" density="25" />
     <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="99,961,28,32"
         origin="0.5,0.45" />
-    <BrokenSprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="376,1,110,176" depth="0.8" maxcondition="80"
+    <BrokenSprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="376,1,110,176"
+        depth="0.8" maxcondition="80"
         fadein="true" />
-    <BrokenSprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="488,1,110,176" depth="0.8" maxcondition="0" />
+    <BrokenSprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="488,1,110,176"
+        depth="0.8" maxcondition="0" />
     <InfectedSprite texture="Content/Items/Gardening/ballastflora.png" sourcerect="8,260,149,170"
         origin="0.5,0.5" />
     <DamagedInfectedSprite texture="Content/Items/Gardening/ballastflora.png"
@@ -107,4 +112,10 @@
         <RequiredItem identifier="rubber" />
         <RequiredItem identifier="fpgacircuit" />
     </Fabricate>
+
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use"
+        msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0"
+        aimpos="85,-10" handle1="0,0" attachable="true" aimable="true">
+        <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </Holdable>
 </Item>
